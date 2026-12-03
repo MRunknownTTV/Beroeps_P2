@@ -28,28 +28,28 @@ en altijd op een **telefoon**.
 
 ## Testronde 1: Figma-prototype
 
-**Datum:** <!-- -->
-**Afgenomen door:** <!-- -->
+**Datum:** <!-- 03-12-26 -->
+**Afgenomen door:** <!-- Sven -->
 
 ### Proefpersonen
 
 | # | Leeftijd / achtergrond | Apparaat | Extern? |
-| --- | --- | --- | --- |
-| P1 |  |  | ja |
-| P2 |  |  | ja |
-| P3 |  |  | ja |
+| --- |------------------------|----------| --- |
+| P1 | 17                     | telefoon | ja |
+| P2 | 17                     | laptop   | ja |
+| P3 | 17                     | telefoon | ja |
 
 ### Resultaten per scenario
 
-| Scenario | Geslaagd? (P1/P2/P3) | Tijd | Observaties (letterlijke quotes) |
-| --- | --- | --- | --- |
-| T1 |  |  |  |
+| Scenario | Geslaagd? (P1/P2/P3) | Tijd    | Observaties (letterlijke quotes)    |
+| --- |----------------------|---------|-------------------------------------|
+| T1 | p1/p2/p3             | te lang | waarom kan ik niet overl op klikken |
 
 ### Bevindingen en vervolgacties
 
-| Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
-| --- | --- | --- | --- |
-|  |  |  |  |
+| Bevinding                                          | Ernst (hoog/laag) | Actie of ontwerpbesluit                       | Issue / PR                 |
+|----------------------------------------------------|-------------------|-----------------------------------------------|----------------------------|
+| je kan geen keuze maken tussen bezorgen of afhalen | hoog              | ik ga zorrgen dat dit in de website wel werkt | dit is nog niet aangemaakt |
 
 ### Conclusie en gemaakte keuzes
 
