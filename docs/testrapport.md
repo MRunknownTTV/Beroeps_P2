@@ -55,6 +55,7 @@ en altijd op een **telefoon**.
 
 <!-- Welke eisen (E-codes) zijn aangepast of aangescherpt op basis van deze ronde? -->
 
+    ik ga focussen dat alles werkt voordat het er goed uit ziet zodat het makkelijker is om het te voltooien en als dat niet lukt hebben we wel een werkent product.
 ---
 
 ## Testronde 2: live app op echte telefoons
