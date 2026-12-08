@@ -69,20 +69,20 @@ en altijd op een **telefoon**.
 
 | # | Leeftijd / achtergrond | Telefoon + browser | Extern? |
 | --- | --- | --- | --- |
-| P1 |  |  | ja |
+| P1 | 17 | Op telefoon, met browser | ja |
 
 ### Resultaten per scenario
 
 | Scenario | Geslaagd? | Tijd | Observaties |
 | --- | --- | --- | --- |
-| T1 |  |  |  |
+| T1 | Ja | 5-10 Min | Niet werkende knoppen |
 
 ### Bevindingen, triage en verbeteringen
 
 | Bevinding | Prioriteit | Verbetering in code | Issue / PR |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Je heb geen verwijder knop wanneer je bij de winkelmand ben | Hoog | Dat gaat komen, zal niet moeilijk wezen | Niet aan begonnen |
 
 ### Conclusie
-
+Visueel is het beter, back-end kan nog wat aan gewerkt worden aagezien dat niet veel was veranderd.
 <!-- Wat is er aantoonbaar beter geworden tussen Testronde 1 en 2? -->
