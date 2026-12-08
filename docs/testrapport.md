@@ -60,7 +60,7 @@ en altijd op een **telefoon**.
 
 ## Testronde 2: live app op echte telefoons
 
-**Datum:** <!-- -->
+**Datum:** <!--  -->
 **URL:** <!-- live Plesk-URL -->
 **Afgenomen door:** <!-- -->
 **Netwerk-throttling gecontroleerd in Chrome DevTools:** ja / nee

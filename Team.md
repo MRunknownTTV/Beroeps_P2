@@ -28,3 +28,30 @@
 ## 5. Consequenties  
 * Wat gebeurt er als iemand afspraken structureel niet nakomt?  
   * *[Bijv: 1e keer = feedback in stand-up. 2e keer = waarschuwing. 3e keer = project zonder teamlid/teamleden maken en toestemming vragen om het .]*  
+
+
+
+
+Code	                            Eis	Prioriteit	                           Komt uit
+E1	Elk gerecht heeft een foto en uitleg in gewone woorden (smaak, pittig ja/nee).	
+Must	
+I1
+E2	Je kunt in maximaal 5 tikken een gerecht bestellen.	
+Must	
+I2
+E3	Het werkt zonder iets te installeren.	
+Must	
+I4
+E4	De app laat de Japanse sfeer zien in kleur, beeld en letters.	
+Must	
+I6, briefing
+E5	Je ziet hoe de soep wordt verpakt en hoe lang het nog duurt.	
+Should	I3
+E6	Je kunt je vorige bestelling opnieuw bestellen.	Should	
+I5
+E7	Filter op "niet pittig" en "vegetarisch".	
+Could	
+I1
+E8	Spaarpunten en klantaccount.	
+Won't	
+buiten scope
