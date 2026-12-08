@@ -84,5 +84,5 @@ en altijd op een **telefoon**.
 | Je heb geen verwijder knop wanneer je bij de winkelmand ben | Hoog | Dat gaat komen, zal niet moeilijk wezen | Niet aan begonnen |
 
 ### Conclusie
-
+Visueel is het beter, back-end kan nog wat aan gewerkt worden aagezien dat niet veel was veranderd.
 <!-- Wat is er aantoonbaar beter geworden tussen Testronde 1 en 2? -->
