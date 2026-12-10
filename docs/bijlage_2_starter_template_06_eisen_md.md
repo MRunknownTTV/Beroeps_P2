@@ -21,14 +21,14 @@ Maxim: 04,05,ERD
 | 03-ideate | ... | ... |
 
 ### Bron: 04-prototype
-| Bron | Eis (testbaar) | Epic |
-| :--- | :--- | :--- |
-| 04-prototype | ... | ... |
+| Bron | Eis (testbaar)                                                           | Epic       |
+| :--- |:-------------------------------------------------------------------------|:-----------|
+| 04-prototype | Ervoor zorgen dat het responsive is en dat de app niet uit elkaar breekt | Responsive |
 
 ### Bron: 05-test
-| Bron | Eis (testbaar) | Epic |
-| :--- | :--- | :--- |
-| 05-test | ... | ... |
+| Bron | Eis (testbaar)                            | Epic     |
+| :--- |:------------------------------------------|:---------|
+| 05-test | Meer toegang tot functies van de telefoon | Functies |
 
 ### Bron: moodboard
 | Bron | Eis (testbaar) | Epic |
@@ -36,9 +36,9 @@ Maxim: 04,05,ERD
 | moodboard | ... | ... |
 
 ### Bron: ERD
-| Bron | Eis (testbaar) | Epic |
-| :--- | :--- | :--- |
-| ERD | ... | ... |
+| Bron | Eis (testbaar)                                                         | Epic  |
+| :--- |:-----------------------------------------------------------------------|:------|
+| ERD | Logische tabellen zodat het goed met elkaar linkt en goed functioneert | Tabel |
 
 ---
 
