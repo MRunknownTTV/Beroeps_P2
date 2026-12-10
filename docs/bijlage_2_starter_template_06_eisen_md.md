@@ -1,0 +1,67 @@
+# Eisen en Taartpunten
+
+## Deel 1: Oogsttabel per bron
+
+### Bron: 01-empathize
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| 01-empathize | ... | ... |
+
+### Bron: 02-define
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| 02-define | ... | ... |
+
+### Bron: 03-ideate
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| 03-ideate | ... | ... |
+
+### Bron: 04-prototype
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| 04-prototype | ... | ... |
+
+### Bron: 05-test
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| 05-test | ... | ... |
+
+### Bron: moodboard
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| moodboard | ... | ... |
+
+### Bron: ERD
+| Bron | Eis (testbaar) | Epic |
+| :--- | :--- | :--- |
+| ERD | ... | ... |
+
+---
+
+## Deel 2: Taartpunten per Epic
+
+### Epic 1: [Naam Epic] (Uitgewerkt door: [Naam])
+1. **[Naam taartpunt 1]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+2. **[Naam taartpunt 2]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+3. **[Naam taartpunt 3]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+
+### Epic 2: [Naam Epic] (Uitgewerkt door: [Naam])
+1. **[Naam taartpunt 1]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+2. **[Naam taartpunt 2]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+3. **[Naam taartpunt 3]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+
+### Epic 3: [Naam Epic] (Uitgewerkt door: [Naam])
+1. **[Naam taartpunt 1]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+2. **[Naam taartpunt 2]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+3. **[Naam taartpunt 3]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+
+### Epic 4: [Naam Epic] (Uitgewerkt door: [Naam])
+1. **[Naam taartpunt 1]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+2. **[Naam taartpunt 2]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+3. **[Naam taartpunt 3]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+
+### Epic 5: [Naam Epic] (Uitgewerkt door: [Naam])
+1. **[Naam taartpunt 1]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+2. **[Naam taartpunt 2]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
+3. **[Naam taartpunt 3]** — Scherm: ... | PHP: ... | Tabel: ... | Test: ...
