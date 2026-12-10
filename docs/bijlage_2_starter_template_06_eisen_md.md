@@ -6,9 +6,9 @@ Maxim: 04,05,ERD
 ## Deel 1: Oogsttabel per bron
 
 ### Bron: 01-empathize
-| Bron | Eis (testbaar) | Epic |
-| :--- | :--- | :--- |
-| 01-empathize | ... | ... |
+| Bron | Eis (testbaar)                            | Epic      |
+| :--- |:------------------------------------------|:----------|
+| 01-empathize | zorg dat je binnen 1 minuut kan bestellen | bestellen |
 
 ### Bron: 02-define
 | Bron | Eis (testbaar) | Epic |
