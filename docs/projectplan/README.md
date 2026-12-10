@@ -4,7 +4,7 @@
 |---|---|
 | Project | Yume Ramen bezorgapp (2024#008) |
 | Opdrachtgever | Yume Ramen |
-| Team | Groep 3 |
+| Team | DMS |
 
 In dit plan geven we elk inzicht, elke eis en elke test een code (zoals **I1**, **E1**, **T1**). Zo kun je zien waar iets vandaan komt.
 
