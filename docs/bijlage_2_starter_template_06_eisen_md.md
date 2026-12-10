@@ -1,5 +1,8 @@
 # Eisen en Taartpunten
 
+Sven: 01,02,03,moodboard
+Maxim: 04,05,ERD
+
 ## Deel 1: Oogsttabel per bron
 
 ### Bron: 01-empathize
