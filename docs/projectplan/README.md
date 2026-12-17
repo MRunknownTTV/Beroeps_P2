@@ -107,9 +107,14 @@ We gebruiken MoSCoW: **M**ust (moet), **S**hould (zou moeten), **C**ould (mag), 
 | E3 | Het werkt zonder iets te installeren. | Must | I4 |
 | E4 | De app laat de Japanse sfeer zien in kleur, beeld en letters. | Must | I6, briefing |
 | E5 | Je ziet hoe de soep wordt verpakt en hoe lang het nog duurt. | Should | I3 |
-| E6 | Je kunt je vorige bestelling opnieuw bestellen. | Should | I5 |
-| E7 | Filter op "niet pittig" en "vegetarisch". | Could | I1 |
-| E8 | Spaarpunten en klantaccount. | Won't | buiten scope |
+| E6 | Je kan de bestelling veranderen vanaf de winkelwagen. | Should | Prototype bekijken |
+| E7 | Je kunt je vorige bestelling opnieuw bestellen. | Should | I5 |
+| E8 | Filter op "niet pittig" en "vegetarisch". | Could | 
+| E9 | Bij het bestelstatus een map zien waar de bezorger op dit moment is | Could | Prototype bekijken |
+| E10 | Je kan drankjes bestellen | Could | Prototype bekijken |
+| E11 | Er zijn geen Kindermenu's | Won't | buiten scope |
+| E12 | Bestellen met spraakbestuuring | Won't | buiten scope |
+| E13 | Spaarpunten en klantaccount. | Won't | buiten scope |
 
 ---
 
